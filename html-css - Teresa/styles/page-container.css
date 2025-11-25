@@ -1,0 +1,79 @@
+/* Page container styles*/
+.Principal-Page {
+    font-family:"Open Sans", sans-serif;}
+
+/*Body Section*/
+.Body-Section {
+    font-family: "Open Sans", sans-serif;
+    display: flex; justify-content: flex-start; align-items:flex-start;
+    padding-top: 20px;
+    padding-bottom: 0px;
+    background: linear-gradient(180deg, #3a3f47 0%, #1a1d23 100%);
+    color: white;
+    margin: 0;
+    max-height:400px;
+    padding-left: 8px;}
+
+/*Left body section*/
+.Body-Section > .Body-Section-Left {flex:1;}
+.Body-Section > .Body-Section-Left > .Body-text {
+    width: 460px;
+    display: flex column;
+    justify-content: center; align-items:center;
+    margin-left:40px;}
+ .Body-Section > .Body-Section-Left > .Body-text h1 {
+    font-size: 1.6em;
+    margin-bottom: 20px;
+    font-weight: 200;}
+.bold {font-weight: 600;}
+.Body-Section > .Body-Section-Left > .Body-text p {
+    font-weight: 200;
+    font-size: 1.4em;
+    line-height: 1.5;
+    margin-bottom: 30px;}
+
+.Body-Section > .Body-Section-Left > .Buttons-text > .SignUpForFree {
+    background: #49cf74;
+    color: black;
+    padding: 14px 16px;
+    font-size: 1.4em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-left:40px;
+    margin-bottom: 40px;
+    font-family: "Open Sans", sans-serif;}
+.Body-Section > .Body-Section-Left > .Buttons-text > .LearnMore {
+    background: #161618;
+    color: white;
+    padding: 14px 16px;
+    font-size: 1.4em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-left:15px;
+    margin-bottom: 40px;
+    font-family: "Open Sans", sans-serif;}
+
+/*Right image section*/
+.Body-Section > .Body-Section-Right {
+    display: flex; flex-direction: column; flex:0.8;
+    align-items: left;
+    padding-bottom: 0;} 
+.Body-Section > .Body-Section-Right >.imagetittle {
+    color: white;
+    font-size: 1em;
+    font-weight:500;
+    margin-bottom: 5px;
+    margin-left: 7px;
+    padding-top: 7px;}
+.Body-Section > .Body-Section-Right >.imagetittle > .blue {color:#4cc9f0;}
+.Code-Image img {
+    width: 100%;
+    display: block;
+    align-items: flex-end;
+    border-radius: 4px;
+    padding-bottom: 0px;
+    height: 370px;}
